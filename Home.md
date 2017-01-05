@@ -55,3 +55,11 @@
 Отметьте «галочкой» необходимые файлы и нажмите на кнопку «Начать обработку видео»
 ![](https://github.com/Sergezaky/My-Caretaker/blob/master/Screen3.png)
 
+Обработка видео выполняется в несколько этапов:
+1. Видеофайл скачивается на компьютер
+2. Запускается утилита ffmpeg, которая обработает скачанный файл и:
+
+* Сохранит картинки  сдвижением в каталог: “You_Catalog”\CameraProc\CameraProcessing\CameraProcessing\bin\Debug\Images если установлена галочка «Обрабатывать в изображение»
+
+*Создаст в каталоге: “You_Catalog”\CameraProc\CameraProcessing\CameraProcessing\bin\Debug\Video видеофайл содержащий все фрагменты движения , если установлена галочка «Обрабатывать в Видео»
+
