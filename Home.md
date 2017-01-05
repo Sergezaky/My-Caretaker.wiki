@@ -21,21 +21,20 @@
 [GENERAL]
 parametres=-vf "select=gt(scene\,0.04),setpts=N/(25*TB)"
 
-
 [CAMERA1]
 
 ip=192.168.1.2:81
 login=admin
-password=9OL9ol
+password=ertrorm
 
 [CAMERA2]
 
 ip=192.168.0.104:81
 login=adminka
-password=9OL9ol
+password=12wer56g
 
 [CAMERA3]
 
 ip=192.168.0.115:81
 login=admin
-password=9OL9ol
+password=8nfbdyjmd
