@@ -61,5 +61,5 @@
 
 * Сохранит картинки  сдвижением в каталог: “You_Catalog”\CameraProc\CameraProcessing\CameraProcessing\bin\Debug\Images если установлена галочка «Обрабатывать в изображение»
 
-*Создаст в каталоге: “You_Catalog”\CameraProc\CameraProcessing\CameraProcessing\bin\Debug\Video видеофайл содержащий все фрагменты движения , если установлена галочка «Обрабатывать в Видео»
+* Создаст в каталоге: “You_Catalog”\CameraProc\CameraProcessing\CameraProcessing\bin\Debug\Video видеофайл содержащий все фрагменты движения , если установлена галочка «Обрабатывать в Видео»
 
