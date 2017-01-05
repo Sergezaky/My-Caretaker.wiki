@@ -23,13 +23,22 @@
 
 `[CAMERA1]`
 `ip=192.168.1.2:81`
+
 `login=admin`
+
 `password=ertrorm`
+
 `[CAMERA2]`
 `ip=192.168.0.104:81`
+
 `login=adminka`
+
 `password=12wer56g`
+
 `[CAMERA3]`
 `ip=192.168.0.115:81`
+
 `login=admin`
+
 `password=8nfbdyjmd`
+
